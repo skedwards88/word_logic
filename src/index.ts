@@ -19,6 +19,7 @@ export * from "./indexToColumn.js";
 export * from "./indexToRow.js";
 export * from "./isKnown.js";
 export * from "./matrixesMatchQ.js";
+export * from "./padArray.js";
 export * from "./partitionArray.js";
 export * from "./pickRandom.js";
 export * from "./shuffleArray.js";
